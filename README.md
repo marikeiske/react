@@ -1,3 +1,11 @@
+# Editable Profile Card
+
+React web exercise with editable name, title, biography and profile image. The main component loads and saves profile data using browser localStorage and uses Tailwind-style classes.
+
+Install dependencies with npm and consult package scripts for Vite startup. Use fictional profile data. Validate image URLs, handle malformed stored JSON and review external image rights before deployment.
+
+## Previous documentation
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
